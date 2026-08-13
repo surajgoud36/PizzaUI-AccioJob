@@ -1,0 +1,83 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: black;
+  color: white;
+  font-family: "Ruda", sans-serif;
+  height: 100vh;
+}
+h1 {
+  font-family: "Quattrocento", serif;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 30px;
+}
+nav {
+  display: flex;
+  flex: 1;
+  justify-content: space-between;
+  align-items: center;
+}
+nav ul {
+  display: flex;
+  list-style: none;
+  margin-left: 20px;
+  flex: 1;
+  justify-content: center;
+  gap: 40px;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+nav a:hover {
+  color: #1da1f2;
+  text-decoration: underline;
+}
+.social-icons {
+  display: flex;
+  gap: 20px;
+}
+.social-icons a {
+  color: white;
+  font-size: 20px;
+  text-decoration: none;
+}
+.social-icons a:hover {
+  color: #1da1f2;
+}
+/* Hero Section */
+.hero {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("images/pizzaLand.png");
+  background-size: cover;
+  background-position: center;
+  padding: 140px;
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+  height: 100%;
+}
+.hero h1 {
+  font-size: 100px;
+}
+.hero hr {
+  width: 50%;
+  border: none;
+  height: 13px;
+  background-color: #f24c4c;
+}
+.hero p {
+  max-width: 600px;
+  font-size: 25px;
+  line-height: 1.5;
+  letter-spacing: 9%;
+}
