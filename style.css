@@ -7,10 +7,15 @@ body {
   background-color: black;
   color: white;
   font-family: "Ruda", sans-serif;
-  height: 100vh;
+  min-height: 100vh;
 }
 h1 {
   font-family: "Quattrocento", serif;
+}
+p{
+  font-size: 25px;
+  line-height: 1.5;
+  letter-spacing: 9%;
 }
 header {
   display: flex;
@@ -53,14 +58,20 @@ nav a:hover {
 .social-icons a:hover {
   color: #1da1f2;
 }
-/* Hero Section */
+
+main{
+  
+}
+section{
+  padding: 50px 100px;
+}
 .hero {
   background-image:
     linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
     url("images/pizzaLand.png");
   background-size: cover;
   background-position: center;
-  padding: 140px;
+  
   display: flex;
   flex-direction: column;
   gap: 80px;
@@ -70,14 +81,139 @@ nav a:hover {
   font-size: 100px;
 }
 .hero hr {
-  width: 50%;
+  width: 40%;
   border: none;
   height: 13px;
   background-color: #f24c4c;
 }
 .hero p {
   max-width: 600px;
-  font-size: 25px;
-  line-height: 1.5;
-  letter-spacing: 9%;
+  
+}
+.about{
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+.about h1{
+  text-align: center;
+}
+.about h1::after{
+  content: "";
+  display: block;
+  max-width: 500px;
+  width: 60%;
+  height: 6px;
+  background-color: #B62828;
+  margin: 10px auto 0;
+}
+.about .content{
+  display: flex;
+  gap: clamp(15px,4vw,80px);
+}
+.about .content p{
+  font-size: clamp(14px, 1.7vw, 25px);
+}
+.about .content .text{
+  flex: 1;
+}
+.about .content .image-container,
+.about .content .img-container{
+  flex: 1;
+  min-width: 0;
+}
+.about .content .image-container img,
+.about .content .img-container img{
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  /* object-fit: cover; */
+}
+.about p::before{
+  content: "";
+  display: block;
+  width: 80%;
+  height: 6px;
+  background-color: #B62828;
+  margin-top: 30px;
+  margin-bottom: 20px;
+}
+/*----- menu ----- */
+.menu h1{
+  text-align: center;
+}
+.menu h1::after{
+  content: "";
+  display: block;
+  width: 300px;
+  height: 6px;
+  background-color: #B62828;
+  margin: 10px auto 0;
+}
+.menu p{
+  margin-top: 50px;
+}
+.menu-items{
+  margin-top: 50px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap:50px;
+}
+.menu-item h3{
+  color: #F2C94C;
+}
+.menu-item .text{
+  margin-top: 10px;
+}
+.menu-item{
+  display: flex;
+  gap: 10px;
+}
+.menu-item .image-container{
+  flex: 1;
+  min-width: 0;
+}
+.menu-item .image-container img{
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  /* object-fit: cover; */
+}
+.menu-item .text{
+  flex: 1;
+}
+.menu p{
+  font-size: clamp(14px, 1.7vw, 25px);
+}
+.menu-item p{
+   font-size: clamp(10px, 1.5vw, 20px);
+   margin-top: 10px;
+   line-height: 40px;
+}
+@media (max-width: 1250px){
+  .menu-item p{
+    line-height: 25px;
+  }
+}
+@media (max-width: 768px) {
+  section{
+    padding: 50px 20px;
+  }
+  .about .content{
+    flex-direction: column-reverse;
+  }
+  .about p::before{
+    margin-top: 10px;
+    
+  }
+  .menu-items{
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .menu-item{
+    /* flex-direction: column; */
+  }
+  .menu-item p{
+    line-height: 15px;
+  }
 }
