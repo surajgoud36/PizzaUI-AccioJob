@@ -23,18 +23,24 @@
   </head>
   <body>
     <header>
-      <button class="hamburger" id="hamburger">
+      <button
+        class="hamburger"
+        id="hamburger"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="main-nav"
+      >
         <i class="fa-solid fa-bars"></i>
       </button>
       <h1>Pizza Restaurant</h1>
-      <nav class="navbar" id="navbar">
+      <nav class="navbar" id="navbar" aria-label="Main Navigation">
         <ul>
-          <li><a href="#">About US</a></li>
-          <li><a href="#">Menu</a></li>
-          <li><a href="#">Blogs</a></li>
-          <li><a href="#">Testimony</a></li>
-          <li><a href="#">Find Us</a></li>
-          <li><a href="#">Our Team</a></li>
+          <li><a href="#landing">Landing Page</a></li>
+          <li><a href="#about-us">About US</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#carousel">Carousel</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#find-us">Find Us</a></li>
         </ul>
         <div class="social-icons">
           <a href="https://www.instagram.com/" target="_blank">
@@ -52,7 +58,7 @@
       </nav>
     </header>
     <main>
-      <section class="hero">
+      <section class="hero" id="landing">
         <h1>Craving for a<br />cheesy pizza?</h1>
         <hr />
         <p>
@@ -61,7 +67,7 @@
           turpis. Aliquam quis leo at nunc tempor faucibus et ac massa.
         </p>
       </section>
-      <section class="about">
+      <section class="about" id="about-us">
         <h1>ABOUT US</h1>
 
         <div class="content">
@@ -80,7 +86,7 @@
           </div>
         </div>
       </section>
-      <section class="menu">
+      <section class="menu" id="menu">
         <h1>MENU</h1>
         <p>
           Explore the wide range of pizza baked in fresh dough and vegetables.
@@ -163,7 +169,7 @@
           </div>
         </div>
       </section>
-      <section class="carousel-section">
+      <section class="carousel-section" id="carousel">
         <h1>Carousel</h1>
         <div id="myCarousel" class="carousel slide" data-bs-ride="carousel">
           <div class="carousel-indicators">
@@ -261,7 +267,7 @@
           </button>
         </div>
       </section>
-      <section class="gallery">
+      <section class="gallery" id="gallery">
         <h1>Gallery</h1>
         <div class="gallery-images">
           <div class="main-image-container">
@@ -279,7 +285,7 @@
           </div>
         </div>
       </section>
-      <section class="find-us">
+      <section class="find-us" id="find-us">
         <h1>Find US</h1>
         <div class="find-us-flex">
           <div class="info-container">
